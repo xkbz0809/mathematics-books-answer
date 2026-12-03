@@ -61,7 +61,7 @@
 | 北京大学荣誉抽象代数作业与试卷（2021–2023） | [PDF](pku-algebra-assignments/solutions-zh.pdf) | — | — | — | [ZIP](pku-algebra-assignments/source.zip) |
 | [Chriss、Ginzburg《表示论与复几何》](chriss-ginzburg-representation-geometry/translation-zh.pdf) | [PDF](chriss-ginzburg-representation-geometry/solutions-zh.pdf) | [PDF](chriss-ginzburg-representation-geometry/errata-zh.pdf) | [PDF](chriss-ginzburg-representation-geometry/errata-en.pdf) | [ZIP](chriss-ginzburg-representation-geometry/translation-source.zip) | [ZIP](chriss-ginzburg-representation-geometry/translation-source.zip) |
 | [Pugh《实数学分析》第 2 版](pugh-real-mathematical-analysis/translation-zh.pdf) | [PDF](pugh-real-mathematical-analysis/solutions-zh.pdf) | [PDF](pugh-real-mathematical-analysis/errata-zh.pdf) | [PDF](pugh-real-mathematical-analysis/errata-en.pdf) | [ZIP](pugh-real-mathematical-analysis/translation-source.zip) | [ZIP](pugh-real-mathematical-analysis/translation-source.zip) |
-| Apostol《微积分》第 1 册（第 2 版）（本次仅收录勘误） | — | [PDF](apostol-calculus-i/errata-zh.pdf) | [PDF](apostol-calculus-i/errata-en.pdf) | — | — |
+| [Apostol《微积分》第 1 册（第 2 版）](apostol-calculus-i/translation-zh.pdf) | [PDF](apostol-calculus-i/solutions-zh.pdf) | [PDF](apostol-calculus-i/errata-zh.pdf) | [PDF](apostol-calculus-i/errata-en.pdf) | [ZIP](apostol-calculus-i/translation-source.zip) | [ZIP](apostol-calculus-i/translation-source.zip) |
 | [Apostol《微积分》第 2 册（第 2 版）](apostol-calculus-ii/translation-zh.pdf) | [PDF](apostol-calculus-ii/solutions-zh.pdf) | [PDF](apostol-calculus-ii/errata-zh.pdf) | [PDF](apostol-calculus-ii/errata-en.pdf) | [ZIP](apostol-calculus-ii/translation-source.zip) | [ZIP](apostol-calculus-ii/translation-source.zip) |
 | [Takeuti、Zaring《公理集合论导论》第 2 版（GTM 1）](gtm1-axiomatic-set-theory/translation-zh.pdf) | [PDF](gtm1-axiomatic-set-theory/solutions-zh.pdf) | [PDF](gtm1-axiomatic-set-theory/errata-zh.pdf) | [PDF](gtm1-axiomatic-set-theory/errata-en.pdf) | [ZIP](gtm1-axiomatic-set-theory/translation-source.zip) | [ZIP](gtm1-axiomatic-set-theory/translation-source.zip) |
 | [Serre《算术教程》（GTM 7）](gtm7-course-in-arithmetic/translation-zh.pdf) | — | [PDF](gtm7-course-in-arithmetic/errata-zh.pdf) | [PDF](gtm7-course-in-arithmetic/errata-en.pdf) | [ZIP](gtm7-course-in-arithmetic/translation-source.zip) | — |
@@ -85,7 +85,7 @@
 
 ## 收录说明
 
-- Apostol《微积分》第一册第 14.19 节第 15、16 题的译稿仅列概要，解答册亦未给出完整解答，本次只收录该册双语勘误。
+- Apostol《微积分》第一册共 2045 题，解答册已完整解答 2043 题。第 14.19 节第 15、16 题仅有题意概要和数学背景。译本与解答共用一个源码包。
 
 - Jacobson《基础代数》两卷收录译本、翻译源码和中英文勘误。Gamelin、Greene《拓扑学引论》第 2 版目前收录中文勘误。
 - GTM 4 和 GTM 76 的中文译本分别为 323 页和 328 页。现存翻译源码均为缺少最终修订的旧快照。GTM 84 的翻译源码为对照 334 页译本核对的重建版。
