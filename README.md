@@ -60,8 +60,11 @@
 | [肖梁《北京大学荣誉抽象代数》（2023 秋）](pku-honors-algebra/translation-zh.pdf) | [PDF](pku-honors-algebra/solutions-zh.pdf) | [PDF](pku-honors-algebra/errata-zh.pdf) | [PDF](pku-honors-algebra/errata-en.pdf) | [ZIP](pku-honors-algebra/translation-source.zip) | [ZIP](pku-honors-algebra/translation-source.zip) |
 | 北京大学荣誉抽象代数作业与试卷（2021–2023） | [PDF](pku-algebra-assignments/solutions-zh.pdf) | — | — | — | [ZIP](pku-algebra-assignments/source.zip) |
 | [Chriss、Ginzburg《表示论与复几何》](chriss-ginzburg-representation-geometry/translation-zh.pdf) | [PDF](chriss-ginzburg-representation-geometry/solutions-zh.pdf) | [PDF](chriss-ginzburg-representation-geometry/errata-zh.pdf) | [PDF](chriss-ginzburg-representation-geometry/errata-en.pdf) | [ZIP](chriss-ginzburg-representation-geometry/translation-source.zip) | [ZIP](chriss-ginzburg-representation-geometry/translation-source.zip) |
+| Apostol《微积分》第 1 册（第 2 版）（本次仅收录勘误） | — | [PDF](apostol-calculus-i/errata-zh.pdf) | [PDF](apostol-calculus-i/errata-en.pdf) | — | — |
 
 ## 收录说明
+
+- Apostol《微积分》第一册第 14.19 节第 15、16 题的译稿仅列概要，解答册亦未给出完整解答，本次只收录该册双语勘误。
 
 - Jacobson《基础代数》两卷收录译本、翻译源码和中英文勘误。Gamelin、Greene《拓扑学引论》第 2 版目前收录中文勘误。
 - GTM 4 和 GTM 76 的中文译本分别为 323 页和 328 页。现存翻译源码均为缺少最终修订的旧快照。GTM 84 的翻译源码为对照 334 页译本核对的重建版。
