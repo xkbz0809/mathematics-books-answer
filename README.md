@@ -54,6 +54,9 @@
 | [Alekseev《阿贝尔定理：问题与解答》](alekseev-abels-theorem/translation-zh.pdf) | — | — | — | [ZIP](alekseev-abels-theorem/translation-source.zip) | — |
 | [Dummit、Foote《抽象代数》](dummit-foote-abstract-algebra/translation-zh.pdf) | — | — | — | [ZIP](dummit-foote-abstract-algebra/translation-source.zip) | — |
 | [Alcock《如何学好数学专业》](alcock-how-to-study-mathematics/translation-zh.pdf) | — | — | — | [ZIP](alcock-how-to-study-mathematics/translation-source.zip) | — |
+| [陶哲轩《实分析》第 I 卷（第 4 版）](tao-analysis-i/translation-zh.pdf) | [PDF](tao-analysis-i/solutions-zh.pdf) | [PDF](tao-analysis-i/errata-zh.pdf) | [PDF](tao-analysis-i/errata-en.pdf) | [ZIP](tao-analysis-i/translation-source.zip) | [ZIP](tao-analysis-i/translation-source.zip) |
+| [陶哲轩《实分析》第 II 卷（第 4 版）](tao-analysis-ii/translation-zh.pdf) | [PDF](tao-analysis-ii/solutions-zh.pdf) | [PDF](tao-analysis-ii/errata-zh.pdf) | [PDF](tao-analysis-ii/errata-en.pdf) | [ZIP](tao-analysis-ii/translation-source.zip) | [ZIP](tao-analysis-ii/translation-source.zip) |
+| [Rotman《群论引论》第 4 版](rotman-theory-of-groups/translation-zh.pdf) | [PDF](rotman-theory-of-groups/solutions-zh.pdf) | [PDF](rotman-theory-of-groups/errata-zh.pdf) | [PDF](rotman-theory-of-groups/errata-en.pdf) | [ZIP](rotman-theory-of-groups/translation-source.zip) | [ZIP](rotman-theory-of-groups/source.zip) |
 
 ## 收录说明
 
