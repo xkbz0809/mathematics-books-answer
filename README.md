@@ -1,4 +1,4 @@
-# mathematics-books-answer
+# mathematicsBooks-AnswersTranslationsErrata
 
 这里收录小可本州整理的数学书中文译本、中英文习题解答、勘误和源码。第一列带链接的书名可打开中文译本。「课后习题解答」和「英文习题解答」分别提供中文和英文解答。「勘误」和「Errata」分别是中文和英文勘误。同一本书的两版勘误记录同一套条目，编号和原书定位相对应。
 
