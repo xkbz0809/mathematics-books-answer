@@ -8,7 +8,7 @@
 
 | 中文翻译 | 课后习题解答 | 勘误 | Errata | 翻译源码 | 解答源码 |
 | --- | --- | --- | --- | --- | --- |
-| [Hilton、Stammbach《同调代数教程》（GTM 4）](gtm4-homological-algebra/GTM4-翻译.pdf) | [PDF](gtm4-homological-algebra/GTM4-习题解答.pdf) | [PDF](gtm4-homological-algebra/GTM4_Errata_ZH.pdf) | [PDF](gtm4-homological-algebra/GTM4_Errata_EN.pdf) | — | — |
+| [Hilton、Stammbach《同调代数教程》（GTM 4）](gtm4-homological-algebra/GTM4-zh.pdf) | [PDF](gtm4-homological-algebra/GTM4-习题解答.pdf) | [PDF](gtm4-homological-algebra/GTM4_Errata_ZH.pdf) | [PDF](gtm4-homological-algebra/GTM4_Errata_EN.pdf) | — | — |
 | [Cohen《简单同伦理论教程》（GTM 10）](gtm10-simple-homotopy-theory/简单同伦理论教程%20中文翻译.pdf) | — | [PDF](gtm10-simple-homotopy-theory/简单同伦理论教程%20中文勘误.pdf) | [PDF](gtm10-simple-homotopy-theory/A%20Course%20in%20Simple-Homotopy%20Theory%20Errata.pdf) | [ZIP](gtm10-simple-homotopy-theory/translation-source.zip) | — |
 | [Anderson、Fuller《环与模范畴》第 2 版（GTM 13）](gtm13-rings-and-categories-of-modules/环与模范畴（第二版）%20中文翻译.pdf) | [PDF](gtm13-rings-and-categories-of-modules/环与模范畴（第二版）%20习题解答.pdf) | [PDF](gtm13-rings-and-categories-of-modules/环与模范畴（第二版）%20中文勘误.pdf) | [PDF](gtm13-rings-and-categories-of-modules/Rings%20and%20Categories%20of%20Modules%20%28Second%20Edition%29%20Errata.pdf) | [ZIP](gtm13-rings-and-categories-of-modules/translation-source.zip) | [ZIP](gtm13-rings-and-categories-of-modules/source.zip) |
 | [Winter《域的结构》（GTM 16）](gtm16-structure-of-fields/域的结构%20中文翻译.pdf) | [PDF](gtm16-structure-of-fields/域的结构%20习题解答.pdf) | [PDF](gtm16-structure-of-fields/域的结构%20中文勘误.pdf) | [PDF](gtm16-structure-of-fields/The%20Structure%20of%20Fields%20Errata.pdf) | [ZIP](gtm16-structure-of-fields/translation-source.zip) | [ZIP](gtm16-structure-of-fields/source.zip) |
